@@ -1,0 +1,12 @@
+
+from time import sleep
+
+
+print('welcome')
+name = input('Enter your name: ')
+sleep(1)
+print(f' hello {name}, welcome to my universe of coding randoms stuff')
+sleep(1)
+Mood = input('how are you feeling today? ')
+if Mood.lower() == 'good':
+    print('That nice to hear!')
